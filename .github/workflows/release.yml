@@ -19,9 +19,9 @@ jobs:
           ref: ${{ github.ref_name }}
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: "20"
+          node-version: "26"
           cache: "npm"
 
       - name: Update package version
@@ -41,7 +41,7 @@ jobs:
         id: package
         run: |
           rm -f *.vsix
-          npx vsce package
+          npx --yes @vscode/vsce@4.1.1 package
           FILE=$(ls secure-notes-sync-*.vsix | tail -n 1)
           echo "vsix=${FILE}" >> "$GITHUB_OUTPUT"
 
