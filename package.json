@@ -15,7 +15,7 @@
     "url": "https://github.com/masahide/SecureNotesSyncVSCodeExt.git"
   },
   "files": [
-    "dist/**",
+    "dist/extension.js",
     "assets/**",
     "README.md",
     "CHANGELOG.md",
