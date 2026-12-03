@@ -175,21 +175,21 @@
     "verify": "npm run typecheck && npm run lint && npm run test"
   },
   "devDependencies": {
-    "@types/node": "~25.3.5",
-    "@types/vscode": "^1.109.0",
+    "@types/node": "~22.20.7",
+    "@types/vscode": "~1.109.0",
     "@types/which": "^3.0.4",
-    "@typescript-eslint/eslint-plugin": "^8.56.1",
-    "@typescript-eslint/parser": "^8.56.1",
-    "@vscode/test-electron": "^2.5.2",
-    "eslint": "^10.0.3",
-    "prettier": "^3.8.1",
-    "ts-loader": "^9.5.4",
-    "typescript": "^5.9.3",
-    "webpack": "^5.105.4",
-    "webpack-cli": "^6.0.1"
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vscode/test-electron": "^3.1.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "ts-loader": "^9.6.2",
+    "typescript": "~6.0.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
   },
   "dependencies": {
-    "uuid": "^14.0.0",
+    "uuid": "^14.0.3",
     "which": "^6.0.1"
   },
   "overrides": {
