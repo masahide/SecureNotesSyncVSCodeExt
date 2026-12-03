@@ -2,7 +2,7 @@
   "name": "secure-notes-sync",
   "displayName": "Secure Notes Sync",
   "description": "A VSCode extension for securely syncing notes with a GitHub repository.",
-  "version": "2026.12.9031123",
+  "version": "2026.12.9031140",
   "publisher": "MasahideYAMASAKI",
   "engines": {
     "vscode": "^1.109.0"
